@@ -1,0 +1,6 @@
+{
+  "name": "MIUI Window Pro V2",
+  "description": "Rootless HyperOS & ColorOS inspired universal Android floating window launcher, smart sidebar, and Shizuku-assisted multitasking manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
